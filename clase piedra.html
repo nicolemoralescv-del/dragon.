@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clase Piedra</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background:linear-gradient(135deg,#1c1c1c,#353535,#121212);
+color:#f0f0f0;
+overflow-x:hidden;
+}
+
+/* Decoración */
+
+.decor1,.decor2{
+position:fixed;
+width:320px;
+height:320px;
+border-radius:50%;
+background:radial-gradient(circle,#9b9b9b44,transparent 70%);
+pointer-events:none;
+animation:float 8s ease-in-out infinite;
+}
+
+.decor1{
+top:-120px;
+left:-120px;
+}
+
+.decor2{
+bottom:-120px;
+right:-120px;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+/* Navegación */
+
+nav{
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(12px);
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:#d7d7d7;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffffff;
+}
+
+/* Secciones */
+
+section{
+min-height:100vh;
+padding:70px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#d8d8d8;
+text-shadow:0 0 25px #a0a0a0;
+}
+
+.hero p{
+max-width:950px;
+margin:20px auto;
+line-height:1.8;
+}
+
+/* Contenedores */
+
+.capsula{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #8d8d8d;
+box-shadow:0 0 25px rgba(255,255,255,.15);
+}
+
+h2{
+color:#d8d8d8;
+margin-bottom:15px;
+font-size:2rem;
+}
+
+/* Tarjetas */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+border-left:4px solid #a5a5a5;
+}
+
+/* Estadísticas */
+
+.stats{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.stats th,
+.stats td{
+padding:15px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.stats th{
+background:#8d8d8d;
+color:#111;
+}
+
+.bar{
+height:18px;
+border-radius:30px;
+background:linear-gradient(90deg,#777,#d9d9d9);
+}
+
+/* Botón */
+
+.boton{
+display:inline-block;
+padding:15px 35px;
+border-radius:15px;
+background:linear-gradient(135deg,#999,#666);
+color:white;
+text-decoration:none;
+font-weight:bold;
+margin-top:20px;
+box-shadow:0 0 20px rgba(255,255,255,.15);
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#susurrante">Muerte Susurrante</a>
+<a href="#grito">Grito Mortal</a>
+<a href="#habilidades">Habilidades</a>
+<a href="#curiosidades">Curiosidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+
+<div class="capsula">
+
+<h1>CLASE PIEDRA</h1>
+
+<p>
+Los dragones de la Clase Piedra son criaturas resistentes y poderosas que mantienen
+una estrecha relación con la tierra, las montañas y el subsuelo. Son conocidos
+por alimentarse de roca, minerales y tierra, utilizando estos materiales como
+parte fundamental de sus habilidades.
+</p>
+
+<br>
+
+<p>
+A pesar de poseer alas relativamente pequeñas en comparación con el tamaño de sus
+cuerpos, son excelentes voladores y excavadores. Muchos de ellos viven bajo tierra,
+donde construyen complejas redes de túneles que pueden extenderse durante kilómetros.
+</p>
+
+<br>
+
+<p>
+Entre los representantes más famosos de esta clase destacan el Muerte Susurrante
+y el legendario Grito Mortal, dos de los dragones excavadores más temidos de todo Berk.
+</p>
+
+</div>
+
+</section>
+
+<section id="susurrante">
+
+<div class="grid">
+
+<div class="capsula">
+
+<h2>Muerte Susurrante</h2>
+
+<p>
+El Muerte Susurrante es uno de los dragones más peligrosos de la Clase Piedra.
+Su capacidad para excavar túneles a gran velocidad le permite atacar desde
+debajo de la tierra sin previo aviso.
+</p>
+
+<br>
+
+<p>
+Su nombre proviene del extraño sonido producido por los anillos giratorios de
+sus dientes, que generan un murmullo inquietante mientras perforan roca y suelo.
+</p>
+
+<br>
+
+<p>
+Es considerado uno de los depredadores subterráneos más eficientes del mundo dragón.
+</p>
+
+</div>
+
+<div class="imgbox">
+<img src="muerte susurrante.webp" alt="Muerte Susurrante">
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="capsula">
+
+<h2>Apariencia</h2>
+
+<p>
+El Muerte Susurrante posee un cuerpo largo y serpentino cubierto por espinas.
+A diferencia de la mayoría de los dragones, no tiene patas y depende únicamente
+de sus alas para desplazarse por el aire.
+</p>
+
+<br>
+
+<p>
+Su característica más distintiva son sus seis anillos de dientes giratorios,
+capaces de triturar enormes cantidades de roca mientras excava. Sus ojos carecen
+de pupilas visibles y presentan una gran sensibilidad a la luz.
+</p>
+
+<br>
+
+<p>
+Su coloración combina tonos gris azulado en la parte superior y colores crema
+en la zona inferior, mientras que las puntas de sus espinas suelen ser rojizas.
+</p>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<div class="capsula">
+
+<h2>Habilidades del Muerte Susurrante</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Excavación Extrema</strong><br>
+Puede atravesar roca sólida creando túneles enormes.
+</div>
+
+<div class="card">
+<strong>Dientes Giratorios</strong><br>
+Seis anillos dentales que trituran todo a su paso.
+</div>
+
+<div class="card">
+<strong>Anillos de Fuego</strong><br>
+Dispara proyectiles circulares de fuego.
+</div>
+
+<div class="card">
+<strong>Lanzamiento de Espinas</strong><br>
+Puede disparar púas desde cualquier parte de su cuerpo.
+</div>
+
+<div class="card">
+<strong>Regeneración</strong><br>
+Sus espinas vuelven a crecer rápidamente.
+</div>
+
+<div class="card">
+<strong>Inteligencia</strong><br>
+Es capaz de desarrollar estrategias complejas durante el combate.
+</div>
+
+</div>
+
+<table class="stats">
+
+<tr>
+<th>Atributo</th>
+<th>Nivel</th>
+</tr>
+
+<tr>
+<td>Fuerza</td>
+<td><div class="bar" style="width:92%"></div></td>
+</tr>
+
+<tr>
+<td>Resistencia</td>
+<td><div class="bar" style="width:95%"></div></td>
+</tr>
+
+<tr>
+<td>Excavación</td>
+<td><div class="bar" style="width:100%"></div></td>
+</tr>
+
+<tr>
+<td>Inteligencia</td>
+<td><div class="bar" style="width:88%"></div></td>
+</tr>
+
+<tr>
+<td>Velocidad</td>
+<td><div class="bar" style="width:80%"></div></td>
+</tr>
+
+</table>
+
+<br>
+
+<div class="card">
+<strong>Debilidad Principal</strong><br><br>
+Sus ojos son extremadamente sensibles a la luz intensa, razón por la cual
+prefiere vivir bajo tierra y rara vez permanece mucho tiempo en la superficie.
+</div>
+
+</div>
+
+</section>
+
+<section id="grito">
+
+<div class="grid">
+
+<div class="imgbox">
+<img src="gif grito mortal.webp" alt="Grito Mortal">
+</div>
+
+<div class="capsula">
+
+<h2>Grito Mortal</h2>
+
+<p>
+El Grito Mortal es una subespecie gigantesca y extremadamente rara del
+Muerte Susurrante. Según las leyendas de Berk, solo nace un ejemplar
+cada cien años.
+</p>
+
+<br>
+
+<p>
+Se distingue por su enorme tamaño, su color blanco albino y sus brillantes
+ojos rojos. Durante Defensores de Berk se convirtió en uno de los enemigos
+más peligrosos que enfrentaron Hipo y sus amigos.
+</p>
+
+<br>
+
+<p>
+Muchos expertos consideran que podría encontrarse entre los dragones más
+grandes jamás registrados.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="capsula">
+
+<h2>Habilidades del Grito Mortal</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Rugido Aturdidor</strong><br>
+Produce ondas sonoras capaces de desorientar dragones.
+</div>
+
+<div class="card">
+<strong>Bolas de Fuego</strong><br>
+Dispara ataques consecutivos gracias a un avanzado sistema de enfriamiento.
+</div>
+
+<div class="card">
+<strong>Túneles Gigantes</strong><br>
+Sus excavaciones son mucho mayores que las del Muerte Susurrante.
+</div>
+
+<div class="card">
+<strong>Espinas Colosales</strong><br>
+Lanza proyectiles mucho más grandes y peligrosos.
+</div>
+
+<div class="card">
+<strong>Tamaño Legendario</strong><br>
+Supera ampliamente a la mayoría de dragones conocidos.
+</div>
+
+<div class="card">
+<strong>Resistencia Superior</strong><br>
+Puede soportar enormes cantidades de daño.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="curiosidades">
+
+<div class="capsula" style="text-align:center;">
+
+<h2>Curiosidades</h2>
+
+<p>
+Los dragones de la Clase Piedra son considerados algunos de los mejores excavadores
+del mundo dragón. Muchas de sus especies pasan gran parte de su vida bajo tierra,
+lo que explica por qué son tan difíciles de estudiar.
+</p>
+
+<br>
+
+<p>
+El Grito Mortal es una de las criaturas más raras conocidas y, según los registros
+de Berk, solamente aparece una vez cada siglo.
+</p>
+
+<a href="Como Entrenar A Tu Dragón.html" class="boton">
+Volver
+</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

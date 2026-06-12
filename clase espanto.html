@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clase Espanto</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background:linear-gradient(135deg,#0b0000,#170202,#090000);
+color:#f5eaea;
+overflow-x:hidden;
+}
+
+/* Decoración */
+
+.decor1,.decor2{
+position:fixed;
+width:300px;
+height:300px;
+border-radius:50%;
+background:radial-gradient(circle,#ff3c3c44,transparent 70%);
+pointer-events:none;
+animation:float 6s ease-in-out infinite;
+}
+
+.decor1{
+top:-100px;
+left:-100px;
+}
+
+.decor2{
+bottom:-100px;
+right:-100px;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
+
+/* Navegación */
+
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(10px);
+padding:15px;
+text-align:center;
+z-index:100;
+}
+
+nav a{
+color:#ff9d9d;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff4d4d;
+}
+
+/* Secciones */
+
+section{
+min-height:100vh;
+padding:70px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:none;
+}
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#ff3c3c;
+text-shadow:0 0 20px #ff3c3c;
+}
+
+.hero p{
+max-width:900px;
+margin:20px auto;
+font-size:1.1rem;
+line-height:1.8;
+}
+
+/* Contenedores */
+
+.capsula{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #ff3c3c;
+box-shadow:0 0 25px rgba(255,60,60,.4);
+}
+
+h2{
+color:#ff4d4d;
+margin-bottom:15px;
+font-size:2rem;
+}
+
+/* Tarjetas */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+border-left:4px solid #ff3c3c;
+}
+
+/* Estadísticas */
+
+.stats{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.stats th,
+.stats td{
+padding:15px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.stats th{
+background:#ff3c3c;
+color:#fff;
+}
+
+.bar{
+height:18px;
+border-radius:30px;
+background:linear-gradient(90deg,#ff3c3c,#ff9d9d);
+}
+
+/* Botón */
+
+.boton{
+display:inline-block;
+padding:15px 35px;
+border-radius:15px;
+background:linear-gradient(135deg,#ff3c3c,#c40000);
+color:white;
+text-decoration:none;
+font-weight:bold;
+margin-top:20px;
+box-shadow:0 0 20px rgba(255,60,60,.4);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#cremallerus">Cremallerus</a>
+<a href="#apariencia">Apariencia</a>
+<a href="#habilidades">Habilidades</a>
+<a href="#curiosidades">Curiosidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+
+<div class="capsula">
+
+<h1>CLASE ESPANTO</h1>
+
+<p>
+Los dragones de la Clase Espanto son conocidos por su apariencia extraña,
+sus comportamientos impredecibles y sus habilidades fuera de lo común.
+Muchos poseen características únicas que los diferencian del resto de las
+clases de dragones. Con el tiempo esta categoría cayó en desuso y varios de
+sus miembros fueron reclasificados dentro de la Clase Misterio.
+</p>
+
+<br>
+
+<p>
+Los dragones más conocidos pertenecientes a esta clase son el
+Cremallerus Espantosus, el Tramphocico y la Pesadilla Voladora.
+Su rareza y complejidad los convierten en algunas de las criaturas más
+fascinantes del mundo de Cómo Entrenar a Tu Dragón.
+</p>
+
+</div>
+
+</section>
+
+<section id="cremallerus">
+
+<div class="grid">
+
+<div class="capsula">
+
+<h2>Cremallerus Espantosus</h2>
+
+<p>
+El Cremallerus Espantosus es uno de los dragones más peculiares y peligrosos
+de toda la franquicia. Posee dos cabezas completamente funcionales y dos
+colas, lo que le permite ejecutar estrategias que ningún otro dragón puede
+realizar.
+</p>
+
+<br>
+
+<p>
+Cada cabeza tiene una personalidad distinta y puede reaccionar de manera
+diferente ante una misma situación. Aunque comparten información y trabajan
+juntas, no siempre están de acuerdo, lo que puede convertirse tanto en una
+ventaja como en una debilidad.
+</p>
+
+</div>
+
+<div class="imgbox">
+<img src="cremallerus espantosus.webp" alt="Cremallerus Espantosus">
+</div>
+
+</div>
+
+</section>
+
+<section id="apariencia">
+
+<div class="grid">
+
+<div class="imgbox">
+<img src="cremallerus espantosus.webp" alt="Cremallerus Espantosus">
+</div>
+
+<div class="capsula">
+
+<h2>Apariencia</h2>
+
+<p>
+El Cremallerus posee un cuerpo largo y flexible similar al de una serpiente.
+Generalmente presenta una coloración verde con vientre amarillo y manchas
+rojizas distribuidas por el resto del cuerpo.
+</p>
+
+<br>
+
+<p>
+Cada cabeza cuenta con cuernos nasales curvos y una personalidad propia.
+Una de las cabezas expulsa gas inflamable mientras la otra genera chispas
+para encenderlo.
+</p>
+
+<br>
+
+<p>
+En casos extremadamente raros pueden nacer ejemplares con tres cabezas,
+lo que los convierte en dragones aún más impredecibles y extraordinarios.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<div class="capsula">
+
+<h2>Habilidades y Debilidades</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Gas Explosivo</strong><br>
+Una cabeza expulsa nitrato de amonio mientras la otra lo enciende,
+permitiendo crear explosiones devastadoras.
+</div>
+
+<div class="card">
+<strong>Barreras de Fuego</strong><br>
+Puede generar muros de llamas para defenderse o bloquear el paso.
+</div>
+
+<div class="card">
+<strong>Desorientación</strong><br>
+El gas puede utilizarse para ocultarse o confundir enemigos.
+</div>
+
+<div class="card">
+<strong>Rueda de Fuego</strong><br>
+Puede prenderse fuego y rodar contra sus adversarios.
+</div>
+
+<div class="card">
+<strong>Inteligencia</strong><br>
+Las dos cabezas trabajan juntas compartiendo información constantemente.
+</div>
+
+<div class="card">
+<strong>Trabajo en Equipo</strong><br>
+Una cabeza puede vigilar mientras la otra caza o explora.
+</div>
+
+</div>
+
+<table class="stats">
+
+<tr>
+<th>Atributo</th>
+<th>Nivel</th>
+</tr>
+
+<tr>
+<td>Inteligencia</td>
+<td><div class="bar" style="width:95%"></div></td>
+</tr>
+
+<tr>
+<td>Ataque</td>
+<td><div class="bar" style="width:92%"></div></td>
+</tr>
+
+<tr>
+<td>Estrategia</td>
+<td><div class="bar" style="width:96%"></div></td>
+</tr>
+
+<tr>
+<td>Precisión</td>
+<td><div class="bar" style="width:88%"></div></td>
+</tr>
+
+<tr>
+<td>Agilidad</td>
+<td><div class="bar" style="width:85%"></div></td>
+</tr>
+
+</table>
+
+<br>
+
+<div class="card">
+
+<strong>Debilidades</strong><br><br>
+
+Las dos cabezas están conectadas, por lo que un veneno o anestésico que
+afecte a una puede incapacitar a ambas. Además, sus distintas personalidades
+pueden provocar discusiones y desacuerdos que reduzcan su efectividad en
+combate.
+
+</div>
+
+</div>
+
+</section>
+
+<section id="curiosidades">
+
+<div class="capsula">
+
+<h2>Curiosidades</h2>
+
+<div class="cards">
+
+<div class="card">
+Es uno de los pocos dragones que posee más de un cerebro funcional.
+</div>
+
+<div class="card">
+Las dos cabezas pueden tener gustos y opiniones completamente diferentes.
+</div>
+
+<div class="card">
+Comparten información visual y sensorial constantemente.
+</div>
+
+<div class="card">
+Fue reclasificado posteriormente dentro de la Clase Misterio.
+</div>
+
+<div class="card">
+Es considerado uno de los dragones más inteligentes registrados en Dragonpedia.
+</div>
+
+<div class="card">
+Montarlo con un único jinete suele provocar problemas de equilibrio durante el vuelo.
+</div>
+
+</div>
+
+<br>
+
+<div style="text-align:center;">
+<a href="Como Entrenar A Tu Dragón.html" class="boton">
+Volver
+</a>
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>

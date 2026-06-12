@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clase Rastreadora Premium</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Segoe UI,Arial,sans-serif;
+background:linear-gradient(135deg,#08110a,#112018,#08110a);
+color:#eef6e8;
+overflow-x:hidden;
+}
+.music{
+position:fixed;
+top:15px;
+right:20px;
+width:50px;
+z-index:999;
+filter:drop-shadow(0 0 10px #69d36f);
+animation:musicFloat 4s ease-in-out infinite;
+transition:.3s;
+}
+.decor1,.decor2{
+position:fixed;width:300px;height:300px;border-radius:50%;
+background:radial-gradient(circle,#69d36f44,transparent 70%);
+animation:float 6s infinite ease-in-out;pointer-events:none}
+.decor1{top:-100px;left:-100px}
+.decor2{bottom:-100px;right:-100px}
+nav{
+position:sticky;top:0;background:rgba(0,0,0,.7);
+backdrop-filter:blur(10px);padding:15px;text-align:center;z-index:100}
+nav a{color:#caffcf;text-decoration:none;margin:0 15px;font-weight:bold}
+section{
+min-height:100vh;padding:70px 8%;display:flex;flex-direction:column;
+justify-content:center;animation:fade 1s ease}
+.hero{text-align:center}
+.hero h1{font-size:5rem;color:#69d36f;text-shadow:0 0 20px #69d36f}
+.hero p{max-width:900px;margin:20px auto}
+.capsula{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+padding:30px;border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.imgbox img{
+width:100%;border-radius:20px;border:2px solid #69d36f;
+box-shadow:0 0 25px rgba(105,211,111,.4)}
+h2{color:#69d36f;margin-bottom:15px}
+.stats{width:100%;border-collapse:collapse;margin-top:20px}
+.stats th,.stats td{padding:15px;border:1px solid rgba(255,255,255,.08)}
+.stats th{background:#69d36f;color:#08110a}
+.bar{height:18px;border-radius:30px;background:linear-gradient(90deg,#69d36f,#d8ffd9)}
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{
+padding:20px;border-radius:20px;background:rgba(255,255,255,.05);
+border-left:4px solid #69d36f}
+@keyframes fade{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-15px)}}
+@keyframes musicFloat{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.hero h1{font-size:3rem}}
+</style>
+</head>
+<body>
+
+<img class="music" src="https://cdn-icons-png.flaticon.com/512/3659/3659784.png">
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nadder">Mortífero Nadder</a>
+<a href="#apariencia">Apariencia</a>
+<a href="#habilidades">Habilidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+<div class="capsula">
+<h1>CLASE RASTREADORA</h1>
+<p>Los dragones de la Clase Rastreadora poseen sentidos extraordinarios para localizar objetivos, encontrar presas y seguir rastros a grandes distancias. Son expertos en percepción, observación y caza.</p>
+</div>
+</section>
+
+<section id="nadder">
+<div class="grid">
+<div class="capsula">
+<h2>Mortífero Nadder</h2>
+<p>Uno de los dragones más comunes y también uno de los más bellos. Es reconocido por sus peligrosas espinas venenosas y por su fuego de magnesio, capaz de fundir metal y piedra con facilidad.</p>
+</div>
+<div class="imgbox">
+<img src="mortifero nadder.webp">
+</div>
+</div>
+</section>
+
+<section id="apariencia">
+<div class="grid">
+<div class="imgbox">
+<img src="mortifero nadder.webp">
+</div>
+<div class="capsula">
+<h2>Apariencia</h2>
+<p>Su aspecto recuerda a un ave rapaz. Posee un cuerno curvo sobre la nariz, una corona de cuernos rectos y una cola cubierta de espinas venenosas. Cuando está alerta, estas púas se despliegan para atacar a sus enemigos.</p>
+</div>
+</div>
+</section>
+
+<section id="habilidades">
+<div class="capsula">
+<h2>Habilidades y Debilidades</h2>
+
+<div class="cards">
+<div class="card"><strong>Velocidad</strong><br>Dragón extremadamente rápido y ágil.</div>
+<div class="card"><strong>Rastreo</strong><br>Gran sentido del olfato y oído.</div>
+<div class="card"><strong>Ataque</strong><br>Espinas venenosas de precisión devastadora.</div>
+<div class="card"><strong>Fuego</strong><br>Llamas de magnesio capaces de fundir roca.</div>
+</div>
+
+<table class="stats">
+<tr><th>Atributo</th><th>Nivel</th></tr>
+<tr><td>Rastreo</td><td><div class="bar" style="width:95%"></div></td></tr>
+<tr><td>Velocidad</td><td><div class="bar" style="width:88%"></div></td></tr>
+<tr><td>Precisión</td><td><div class="bar" style="width:96%"></div></td></tr>
+<tr><td>Ataque</td><td><div class="bar" style="width:90%"></div></td></tr>
+<tr><td>Agilidad</td><td><div class="bar" style="width:92%"></div></td></tr>
+</table>
+
+<br>
+<p>Su principal debilidad es el punto ciego ubicado sobre su nariz. Debido a ello suele apoyarse más en el olfato y el oído para detectar amenazas.</p>
+
+<br>
+<div class="card">
+<strong>Habilidad Oculta:</strong> Disparo Sencillo. Al tocar un punto específico en la nuca del dragón, puede lanzar una espina perfectamente centrada hacia el objetivo.
+</div>
+
+</div>
+</section>
+
+
+<section style="min-height:auto;padding:50px 8%;">
+<div class="capsula" style="text-align:center;">
+<h2>Navegación</h2>
+<p style="margin:15px 0;">Regresar a la página principal.</p>
+<a href="Como Entrenar A Tu Dragón.html" style="display:inline-block;padding:15px 35px;border-radius:15px;background:linear-gradient(135deg,#69d36f,#4fb855);color:#08110a;text-decoration:none;font-weight:bold;box-shadow:0 0 20px rgba(105,211,111,.4);">
+⬅ Volver
+</a>
+</div>
+</section>
+</body>
+</html>

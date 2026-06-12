@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clase Misterio Premium</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Segoe UI,Arial,sans-serif;background:linear-gradient(135deg,#08110a,#112018,#08110a);color:#eef6e8}
+nav{position:sticky;top:0;background:rgba(0,0,0,.7);backdrop-filter:blur(10px);padding:15px;text-align:center}
+nav a{color:#caffcf;text-decoration:none;margin:0 15px;font-weight:bold}
+section{min-height:100vh;padding:70px 8%;display:flex;flex-direction:column;justify-content:center}
+.hero{text-align:center}
+.hero h1{font-size:5rem;color:#69d36f;text-shadow:0 0 20px #69d36f}
+.capsula{background:rgba(255,255,255,.06);backdrop-filter:blur(12px);padding:30px;border-radius:25px;border:1px solid rgba(255,255,255,.08)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.imgbox img{width:100%;border-radius:20px;border:2px solid #69d36f}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{padding:20px;border-radius:20px;background:rgba(255,255,255,.05);border-left:4px solid #69d36f}
+.stats{width:100%;border-collapse:collapse;margin-top:20px}
+.stats th,.stats td{padding:15px;border:1px solid rgba(255,255,255,.08)}
+.stats th{background:#69d36f;color:#08110a}
+.bar{height:18px;border-radius:30px;background:linear-gradient(90deg,#69d36f,#d8ffd9)}
+h2{color:#69d36f;margin-bottom:15px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.hero h1{font-size:3rem}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#alaeterna">Alaeterna</a>
+<a href="#apariencia">Apariencia</a>
+<a href="#habilidades">Habilidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+<div class="capsula">
+<h1>CLASE MISTERIO</h1>
+<p>Los dragones de la Clase Misterio poseen habilidades únicas y extraordinarias que aún no se conocen por completo. Muchos son considerados mitos debido a lo difícil que resulta encontrarlos.</p>
+</div>
+</section>
+
+<section id="alaeterna">
+<div class="grid">
+<div class="capsula">
+<h2>Alaeterna</h2>
+<p>Gigantesco dragón de la Clase Misterio, conocido por su apariencia de montaña viviente y por su inmenso poder. Es un líder natural y uno de los dragones más enigmáticos.</p>
+</div>
+<div class="imgbox">
+<img src="alaeterna.webp" alt="Alaeterna">
+</div>
+</div>
+</section>
+
+<section id="apariencia">
+<div class="grid">
+<div class="imgbox"><img src="alaeterna.webp" alt="Alaeterna"></div>
+<div class="capsula">
+<h2>Apariencia</h2>
+<p>Su cuerpo está cubierto de vegetación y corteza similar a la madera, con cuernos que parecen ramas. Gracias a este aspecto puede camuflarse perfectamente como una montaña o bosque.</p>
+</div>
+</div>
+</section>
+
+<section id="habilidades">
+<div class="capsula">
+<h2>Habilidades y Características</h2>
+<div class="cards">
+<div class="card"><b>Camuflaje</b><br>Se mezcla con la naturaleza gracias a su vegetación.</div>
+<div class="card"><b>Lava</b><br>Dispara enormes cantidades de lava.</div>
+<div class="card"><b>Telepatía</b><br>Se le atribuyen conexiones mentales especiales.</div>
+<div class="card"><b>Liderazgo</b><br>Actúa como alfa de su propio nido.</div>
+</div>
+<table class="stats">
+<tr><th>Atributo</th><th>Nivel</th></tr>
+<tr><td>Camuflaje</td><td><div class="bar" style="width:100%"></div></td></tr>
+<tr><td>Poder</td><td><div class="bar" style="width:96%"></div></td></tr>
+<tr><td>Resistencia</td><td><div class="bar" style="width:99%"></div></td></tr>
+<tr><td>Liderazgo</td><td><div class="bar" style="width:95%"></div></td></tr>
+<tr><td>Misterio</td><td><div class="bar" style="width:100%"></div></td></tr>
+</table>
+<br>
+<div class="card"><strong>Dato:</strong> Puede dormir durante largos periodos, producir sedantes, rugir con una fuerza capaz de derribar dragones en vuelo y mantiene un séquito de "Retoños".</div>
+</div>
+</section>
+
+<section style="min-height:auto;padding:50px 8%;">
+<div class="capsula" style="text-align:center;">
+<h2>Navegación</h2>
+<a href="Como Entrenar A Tu Dragón.html" style="display:inline-block;padding:15px 35px;border-radius:15px;background:linear-gradient(135deg,#69d36f,#4fb855);color:#08110a;text-decoration:none;font-weight:bold;">⬅ Volver</a>
+</div>
+</section>
+</body>
+</html>

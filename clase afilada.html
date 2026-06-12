@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clase Afilada Premium</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+font-family:Segoe UI,Arial,sans-serif;
+background:linear-gradient(135deg,#14071f,#2a0d40,#14071f);
+color:#f5ecff;
+overflow-x:hidden;
+}
+
+.decor1,.decor2{
+position:fixed;
+width:300px;
+height:300px;
+border-radius:50%;
+background:radial-gradient(circle,#b84dff55,transparent 70%);
+pointer-events:none;
+animation:float 6s infinite ease-in-out;
+}
+
+.decor1{top:-100px;left:-100px}
+.decor2{bottom:-100px;right:-100px}
+
+nav{
+position:sticky;
+top:0;
+padding:15px;
+text-align:center;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(10px);
+z-index:100;
+}
+
+nav a{
+color:#f0cfff;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+section{
+min-height:100vh;
+padding:70px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#c86cff;
+text-shadow:0 0 20px #c86cff;
+}
+
+.hero p{
+max-width:900px;
+margin:20px auto;
+}
+
+.capsula{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(12px);
+border-radius:25px;
+padding:30px;
+border:1px solid rgba(255,255,255,.08);
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #c86cff;
+box-shadow:0 0 25px rgba(200,108,255,.5);
+}
+
+h2{
+color:#d88cff;
+margin-bottom:15px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+border-left:4px solid #c86cff;
+}
+
+.stats{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.stats th,
+.stats td{
+padding:15px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.stats th{
+background:#c86cff;
+color:#14071f;
+}
+
+.bar{
+height:18px;
+border-radius:30px;
+background:linear-gradient(90deg,#c86cff,#f0cfff);
+}
+
+@keyframes float{
+50%{transform:translateY(-15px)}
+}
+
+@media(max-width:900px){
+.grid{
+grid-template-columns:1fr;
+}
+.hero h1{
+font-size:3rem;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#cortatormentas">Cortatormentas</a>
+<a href="#apariencia">Apariencia</a>
+<a href="#habilidades">Habilidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+<div class="capsula">
+<h1>CLASE AFILADA</h1>
+
+<p>
+Los dragones de la Clase Afilada son conocidos por ser extremadamente rápidos,
+vanidosos y poseer partes corporales peligrosamente afiladas como púas,
+garras y aguijones. Son elegantes, veloces y letales.
+</p>
+
+</div>
+</section>
+
+<section id="cortatormentas">
+
+<div class="grid">
+
+<div class="capsula">
+<h2>Cortatormentas</h2>
+
+<p>
+El Cortatormentas es uno de los dragones más impresionantes de la Clase
+Afilada. Aparece en Cómo Entrenar a tu Dragón 2 y es conocido por sus
+cuatro alas, su enorme capacidad de maniobra y su poderoso fuego explosivo.
+</p>
+
+</div>
+
+<div class="imgbox">
+<img src="Brincanubes.webp">
+</div>
+
+</div>
+
+</section>
+
+<section id="apariencia">
+
+<div class="grid">
+
+<div class="imgbox">
+<img src="Brincanubes.webp">
+</div>
+
+<div class="capsula">
+
+<h2>Apariencia</h2>
+
+<p>
+Posee dos pares de alas formando una figura en X. Su rostro es plano,
+con bigotes anaranjados, grandes cuernos protectores y crestas de color
+naranja detrás de ellos.
+</p>
+
+<br>
+
+<p>
+Su cuerpo es marrón anaranjado en la parte superior y naranja claro en la
+zona ventral. Solo posee patas traseras y una cola con aletas similares
+a las del Furia Nocturna.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<div class="capsula">
+
+<h2>Habilidades y Características</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Vuelo Avanzado</strong><br>
+Las cuatro alas le permiten realizar maniobras aéreas extraordinarias.
+</div>
+
+<div class="card">
+<strong>Agilidad</strong><br>
+Puede atravesar espacios estrechos y realizar giros cerrados.
+</div>
+
+<div class="card">
+<strong>Visión</strong><br>
+Su cuello puede girar hasta 360 grados.
+</div>
+
+<div class="card">
+<strong>Fuego Explosivo</strong><br>
+Lanza enormes torbellinos de fuego altamente destructivos.
+</div>
+
+</div>
+
+<table class="stats">
+
+<tr>
+<th>Atributo</th>
+<th>Nivel</th>
+</tr>
+
+<tr>
+<td>Velocidad</td>
+<td><div class="bar" style="width:95%"></div></td>
+</tr>
+
+<tr>
+<td>Agilidad</td>
+<td><div class="bar" style="width:98%"></div></td>
+</tr>
+
+<tr>
+<td>Vuelo</td>
+<td><div class="bar" style="width:100%"></div></td>
+</tr>
+
+<tr>
+<td>Poder de Fuego</td>
+<td><div class="bar" style="width:92%"></div></td>
+</tr>
+
+<tr>
+<td>Combate</td>
+<td><div class="bar" style="width:90%"></div></td>
+</tr>
+
+</table>
+
+<br>
+
+<div class="card">
+<strong>Dato Especial:</strong>
+Las alas del Cortatormentas pueden actuar por separado o unirse para
+funcionar como una sola estructura de vuelo, otorgándole una capacidad
+de maniobra única entre los dragones.
+</div>
+
+</div>
+
+</section>
+
+<section style="min-height:auto;padding:50px 8%;">
+
+<div class="capsula" style="text-align:center;">
+
+<h2>Navegación</h2>
+
+<p style="margin:15px 0;">
+Regresar a la página principal.
+</p>
+
+<a href="Como Entrenar A Tu Dragón.html"
+style="display:inline-block;padding:15px 35px;border-radius:15px;
+background:linear-gradient(135deg,#c86cff,#9b43ff);
+color:white;text-decoration:none;font-weight:bold;">
+
+⬅ Volver
+
+</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

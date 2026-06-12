@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clase Fogonero</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background:linear-gradient(135deg,#2b0900,#4a1200,#1d0600);
+color:#fff4ee;
+overflow-x:hidden;
+}
+
+/* Decoración */
+
+.decor1,.decor2{
+position:fixed;
+width:320px;
+height:320px;
+border-radius:50%;
+background:radial-gradient(circle,#ff6a0044,transparent 70%);
+pointer-events:none;
+animation:float 7s ease-in-out infinite;
+}
+
+.decor1{
+top:-120px;
+left:-120px;
+}
+
+.decor2{
+bottom:-120px;
+right:-120px;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+/* Navegación */
+
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(12px);
+padding:15px;
+text-align:center;
+z-index:999;
+}
+
+nav a{
+color:#ffbc80;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff7b00;
+}
+
+/* Secciones */
+
+section{
+min-height:100vh;
+padding:70px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#ff7b00;
+text-shadow:0 0 25px #ff7b00;
+}
+
+.hero p{
+max-width:900px;
+margin:20px auto;
+line-height:1.8;
+}
+
+/* Contenedores */
+
+.capsula{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #ff7b00;
+box-shadow:0 0 25px rgba(255,123,0,.4);
+}
+
+h2{
+color:#ff7b00;
+margin-bottom:15px;
+font-size:2rem;
+}
+
+/* Tarjetas */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+border-left:4px solid #ff7b00;
+}
+
+/* Tabla */
+
+.stats{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.stats th,
+.stats td{
+padding:15px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.stats th{
+background:#ff7b00;
+color:#220900;
+}
+
+.bar{
+height:18px;
+border-radius:30px;
+background:linear-gradient(90deg,#ff7b00,#ffd18a);
+}
+
+/* Botón */
+
+.boton{
+display:inline-block;
+padding:15px 35px;
+border-radius:15px;
+background:linear-gradient(135deg,#ff7b00,#ff3d00);
+color:white;
+font-weight:bold;
+text-decoration:none;
+margin-top:20px;
+box-shadow:0 0 20px rgba(255,123,0,.5);
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#pesadilla">Pesadilla Monstruosa</a>
+<a href="#muerte">Muerte Roja</a>
+<a href="#habilidades">Habilidades</a>
+<a href="#curiosidades">Curiosidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+
+<div class="capsula">
+
+<h1>CLASE FOGONERO</h1>
+
+<p>
+Los dragones de la Clase Fogonero son conocidos por poseer algunos de los fuegos
+más potentes y destructivos de todo el mundo dragón. Son criaturas impulsivas,
+agresivas y extremadamente peligrosas cuando se sienten amenazadas.
+</p>
+
+<br>
+
+<p>
+Una característica distintiva de esta clase es su enorme capacidad para generar
+llamas durante largos periodos de tiempo. Algunas especies incluso son capaces
+de cubrir su propio cuerpo con fuego sin sufrir daño alguno.
+</p>
+
+<br>
+
+<p>
+Entre los representantes más famosos de esta clase se encuentran la Pesadilla
+Monstruosa y la gigantesca Muerte Roja, dos de los dragones más temidos de la saga.
+</p>
+
+</div>
+
+</section>
+
+<section id="pesadilla">
+
+<div class="grid">
+
+<div class="capsula">
+
+<h2>Pesadilla Monstruosa</h2>
+
+<p>
+La Pesadilla Monstruosa es uno de los dragones más agresivos y poderosos de la
+Clase Fogonero. Durante mucho tiempo fue considerada una de las especies más
+peligrosas conocidas por los vikingos.
+</p>
+
+<br>
+
+<p>
+Su aspecto intimidante, velocidad impresionante y capacidad para envolverse en
+llamas la convierten en una rival extremadamente difícil de derrotar.
+</p>
+
+<br>
+
+<p>
+A pesar de su carácter agresivo, también puede desarrollar una fuerte lealtad
+hacia su jinete cuando se establece un vínculo de confianza.
+</p>
+
+</div>
+
+<div class="imgbox">
+<img src="pesadilla mostruosa.webp" alt="Pesadilla Monstruosa">
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="capsula">
+
+<h2>Apariencia</h2>
+
+<p>
+Las Pesadillas Monstruosas suelen presentar colores que van desde tonos
+púrpura y azul hasta rojo intenso. Poseen un cuello largo y flexible,
+una cola alargada y grandes alas que les permiten alcanzar velocidades
+muy elevadas durante el vuelo.
+</p>
+
+<br>
+
+<p>
+Su cuerpo combina elegancia y ferocidad, convirtiéndola en una de las especies
+más reconocibles de toda la franquicia.
+</p>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<div class="capsula">
+
+<h2>Habilidades de la Pesadilla Monstruosa</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Gel de Pesadilla</strong><br>
+Produce una sustancia inflamable que utiliza para iniciar incendios.
+</div>
+
+<div class="card">
+<strong>Cuerpo en Llamas</strong><br>
+Puede cubrir completamente su cuerpo con fuego sin sufrir daño.
+</div>
+
+<div class="card">
+<strong>Aplauso de Alas</strong><br>
+Genera ráfagas de viento capaces de derribar varios enemigos.
+</div>
+
+<div class="card">
+<strong>Velocidad</strong><br>
+Es una de las especies más rápidas conocidas.
+</div>
+
+<div class="card">
+<strong>Poder de Ataque</strong><br>
+Sus llamas son extremadamente destructivas.
+</div>
+
+<div class="card">
+<strong>Combate Aéreo</strong><br>
+Destaca especialmente en persecuciones y carreras de dragones.
+</div>
+
+</div>
+
+<table class="stats">
+
+<tr>
+<th>Atributo</th>
+<th>Nivel</th>
+</tr>
+
+<tr>
+<td>Ataque</td>
+<td><div class="bar" style="width:95%"></div></td>
+</tr>
+
+<tr>
+<td>Velocidad</td>
+<td><div class="bar" style="width:98%"></div></td>
+</tr>
+
+<tr>
+<td>Resistencia</td>
+<td><div class="bar" style="width:88%"></div></td>
+</tr>
+
+<tr>
+<td>Fuego</td>
+<td><div class="bar" style="width:100%"></div></td>
+</tr>
+
+<tr>
+<td>Agilidad</td>
+<td><div class="bar" style="width:82%"></div></td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section id="muerte">
+
+<div class="grid">
+
+<div class="imgbox">
+<img src="muerte roja.webp" alt="Muerte Roja">
+</div>
+
+<div class="capsula">
+
+<h2>Muerte Roja</h2>
+
+<p>
+La Muerte Roja fue el principal antagonista de la primera película.
+Este gigantesco dragón dominaba a otros mediante el miedo y utilizaba su enorme
+tamaño para mantener el control sobre todo un nido de dragones.
+</p>
+
+<br>
+
+<p>
+Vivía dentro de un enorme volcán activo y obligaba a otras especies a llevarle
+alimento constantemente para evitar ser devoradas.
+</p>
+
+<br>
+
+<p>
+Su presencia era tan aterradora que incluso los dragones más poderosos le
+obedecían sin cuestionarla.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="capsula">
+
+<h2>Habilidades y Debilidades de la Muerte Roja</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Tamaño Gigante</strong><br>
+Una de las criaturas más grandes vistas en la franquicia.
+</div>
+
+<div class="card">
+<strong>Seis Ojos</strong><br>
+Prácticamente no posee puntos ciegos.
+</div>
+
+<div class="card">
+<strong>Aliento de Metano</strong><br>
+Produce enormes explosiones de fuego.
+</div>
+
+<div class="card">
+<strong>Piel Resistente</strong><br>
+Tolera altas temperaturas y lava volcánica.
+</div>
+
+<div class="card">
+<strong>Control por Miedo</strong><br>
+Gobierna mediante la intimidación y la fuerza.
+</div>
+
+<div class="card">
+<strong>Punto Débil Interno</strong><br>
+No es resistente al fuego dentro de su cuerpo.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="curiosidades">
+
+<div class="capsula" style="text-align:center;">
+
+<h2>Curiosidades</h2>
+
+<p>
+Los dragones de la Clase Fogonero destacan por poseer la mayor potencia de fuego
+de todas las clases conocidas. Muchas especies pueden seguir lanzando ataques
+durante largos periodos sin agotarse, convirtiéndolos en algunos de los dragones
+más peligrosos del universo de Cómo Entrenar a Tu Dragón.
+</p>
+
+<br>
+
+<p>
+Cuando una especie de esta clase enferma o se debilita, puede perder temporalmente
+su capacidad de producir fuego, algo extremadamente raro entre los dragones.
+</p>
+
+<a href="Como Entrenar A Tu Dragón.html" class="boton">
+Volver
+</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

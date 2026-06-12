@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Clase Marejada</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background:linear-gradient(135deg,#021426,#04294a,#021426);
+color:#eef8ff;
+overflow-x:hidden;
+}
+
+/* Decoración */
+
+.decor1,.decor2{
+position:fixed;
+width:320px;
+height:320px;
+border-radius:50%;
+background:radial-gradient(circle,#5dd9ff44,transparent 70%);
+pointer-events:none;
+animation:float 7s ease-in-out infinite;
+}
+
+.decor1{
+top:-120px;
+left:-120px;
+}
+
+.decor2{
+bottom:-120px;
+right:-120px;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+/* Navegación */
+
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,.65);
+backdrop-filter:blur(12px);
+padding:15px;
+text-align:center;
+z-index:999;
+}
+
+nav a{
+color:#a8ecff;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#5dd9ff;
+}
+
+/* Secciones */
+
+section{
+min-height:100vh;
+padding:70px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#5dd9ff;
+text-shadow:0 0 25px #5dd9ff;
+}
+
+.hero p{
+max-width:900px;
+margin:20px auto;
+line-height:1.8;
+}
+
+/* Contenedores */
+
+.capsula{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:35px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #5dd9ff;
+box-shadow:0 0 25px rgba(93,217,255,.4);
+}
+
+h2{
+color:#5dd9ff;
+margin-bottom:15px;
+font-size:2rem;
+}
+
+/* Tarjetas */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+border-left:4px solid #5dd9ff;
+}
+
+/* Estadísticas */
+
+.stats{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.stats th,
+.stats td{
+padding:15px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.stats th{
+background:#5dd9ff;
+color:#001522;
+}
+
+.bar{
+height:18px;
+border-radius:30px;
+background:linear-gradient(90deg,#5dd9ff,#d7f8ff);
+}
+
+/* Botón */
+
+.boton{
+display:inline-block;
+padding:15px 35px;
+border-radius:15px;
+background:linear-gradient(135deg,#5dd9ff,#2697ff);
+color:#001522;
+font-weight:bold;
+text-decoration:none;
+margin-top:20px;
+box-shadow:0 0 20px rgba(93,217,255,.4);
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#salvajibestia">Salvajibestia</a>
+<a href="#caracteristicas">Características</a>
+<a href="#apariencia">Apariencia</a>
+<a href="#habilidades">Habilidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+
+<div class="capsula">
+
+<h1>CLASE MAREJADA</h1>
+
+<p>
+Los dragones de la Clase Marejada habitan principalmente en los océanos,
+mares y regiones costeras del mundo. Debido a que pasan gran parte de su vida
+en las profundidades marinas, son criaturas difíciles de observar y estudiar.
+</p>
+
+<br>
+
+<p>
+A diferencia de muchas otras clases, estos dragones suelen reemplazar el fuego
+tradicional por habilidades especiales como agua hirviendo, rugidos sónicos,
+electricidad, aliento congelante y otros ataques relacionados con el océano y
+las bajas temperaturas.
+</p>
+
+<br>
+
+<p>
+Son considerados algunos de los dragones más resistentes y poderosos de toda la
+franquicia, dominando territorios marinos inmensos y ocupando frecuentemente el
+papel de líderes naturales dentro de las poblaciones de dragones.
+</p>
+
+</div>
+
+</section>
+
+<section id="salvajibestia">
+
+<div class="grid">
+
+<div class="capsula">
+
+<h2>Salvajibestia</h2>
+
+<p>
+El Salvajibestia es uno de los dragones más impresionantes y poderosos de toda
+la saga de Cómo Entrenar a Tu Dragón. Apareció en la segunda y tercera película
+de la franquicia y es reconocido como una especie Alfa natural.
+</p>
+
+<br>
+
+<p>
+Gracias a su inmenso tamaño y a su capacidad para controlar otros dragones,
+es considerado una de las criaturas más influyentes del mundo conocido.
+</p>
+
+<br>
+
+<p>
+Actualmente se cree que quedan muy pocos ejemplares de esta especie, lo que
+convierte cada aparición en un acontecimiento extraordinario.
+</p>
+
+</div>
+
+<div class="imgbox">
+<img src="salvajibestia.webp" alt="Salvajibestia">
+</div>
+
+</div>
+
+</section>
+
+<section id="caracteristicas">
+
+<div class="capsula">
+
+<h2>Características Generales</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Tamaño Colosal</strong><br>
+Es uno de los dragones más grandes vistos en toda la franquicia.
+</div>
+
+<div class="card">
+<strong>Especie Alfa</strong><br>
+Posee la capacidad de liderar y controlar otros dragones.
+</div>
+
+<div class="card">
+<strong>Aliento Congelante</strong><br>
+Expulsa enormes cantidades de hielo y aire helado.
+</div>
+
+<div class="card">
+<strong>Defensa Extrema</strong><br>
+Su cuerpo está cubierto por gruesas escamas y picos protectores.
+</div>
+
+<div class="card">
+<strong>Resistencia</strong><br>
+Puede soportar daños que destruirían a la mayoría de dragones.
+</div>
+
+<div class="card">
+<strong>Dominio Marino</strong><br>
+Se adapta perfectamente a las regiones oceánicas.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="apariencia">
+
+<div class="grid">
+
+<div class="imgbox">
+<img src="salvajibestia.webp" alt="Salvajibestia">
+</div>
+
+<div class="capsula">
+
+<h2>Apariencia</h2>
+
+<p>
+El Salvajibestia posee un cuerpo gigantesco y robusto cubierto por escamas
+gruesas y numerosas protuberancias óseas. Su aspecto recuerda parcialmente a
+un mamut debido a sus enormes colmillos curvados.
+</p>
+
+<br>
+
+<p>
+A pesar de poseer múltiples alas, su enorme tamaño le impide volar. Su cabeza
+está rodeada por una gran cantidad de picos que forman una especie de corona,
+acentuando su apariencia de rey entre los dragones.
+</p>
+
+<br>
+
+<p>
+Su boca presenta una estructura diferente a la de la mayoría de especies,
+permitiéndole expulsar un poderoso aliento congelante. Sus colores pueden
+variar entre blanco, marrón oscuro, gris y tonalidades púrpuras.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<div class="capsula">
+
+<h2>Habilidades y Debilidades</h2>
+
+<div class="cards">
+
+<div class="card">
+<strong>Control Alfa</strong><br>
+Puede influir y dirigir a otros dragones mediante señales especiales.
+</div>
+
+<div class="card">
+<strong>Aliento Congelante</strong><br>
+Genera enormes estructuras de hielo capaces de inmovilizar enemigos.
+</div>
+
+<div class="card">
+<strong>Fuerza Brutal</strong><br>
+Su tamaño le permite causar daños masivos con facilidad.
+</div>
+
+<div class="card">
+<strong>Defensa Natural</strong><br>
+Las escamas y picos de su cuerpo funcionan como una armadura.
+</div>
+
+<div class="card">
+<strong>Resistencia</strong><br>
+Puede soportar ataques durante largos períodos de combate.
+</div>
+
+<div class="card">
+<strong>Presencia Imponente</strong><br>
+Su sola aparición puede intimidar incluso a otros dragones gigantes.
+</div>
+
+</div>
+
+<table class="stats">
+
+<tr>
+<th>Atributo</th>
+<th>Nivel</th>
+</tr>
+
+<tr>
+<td>Poder</td>
+<td><div class="bar" style="width:100%"></div></td>
+</tr>
+
+<tr>
+<td>Resistencia</td>
+<td><div class="bar" style="width:98%"></div></td>
+</tr>
+
+<tr>
+<td>Defensa</td>
+<td><div class="bar" style="width:99%"></div></td>
+</tr>
+
+<tr>
+<td>Liderazgo</td>
+<td><div class="bar" style="width:100%"></div></td>
+</tr>
+
+<tr>
+<td>Agilidad</td>
+<td><div class="bar" style="width:55%"></div></td>
+</tr>
+
+</table>
+
+<br>
+
+<div class="card">
+
+<strong>Debilidad Principal</strong><br><br>
+
+Su inmenso tamaño limita enormemente su movilidad. A diferencia de otros
+dragones gigantes, no puede volar y depende principalmente de su fuerza,
+resistencia y poder congelante para imponerse en combate.
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="capsula" style="text-align:center;">
+
+<h2>Curiosidades</h2>
+
+<p>
+El Salvajibestia es una de las pocas especies consideradas Alfa por naturaleza.
+Su tamaño supera al de la mayoría de dragones conocidos y es uno de los seres
+más poderosos jamás vistos en el universo de Cómo Entrenar a Tu Dragón.
+</p>
+
+<a href="Como Entrenar A Tu Dragón.html" class="boton">
+Volver
+</a>
+
+</div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cómo Entrenar a Tu Dragón</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#050b1f,#0c1d45,#08112b);
+color:white;
+overflow-x:hidden;
+}
+
+/* Decoración */
+
+.decor1,.decor2{
+position:fixed;
+width:350px;
+height:350px;
+border-radius:50%;
+background:radial-gradient(circle,#4db8ff44,transparent 70%);
+pointer-events:none;
+animation:float 7s ease-in-out infinite;
+}
+
+.decor1{
+top:-120px;
+left:-120px;
+}
+
+.decor2{
+bottom:-120px;
+right:-120px;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+/* Navegación */
+
+nav{
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(0,0,0,.55);
+backdrop-filter:blur(12px);
+padding:18px;
+text-align:center;
+}
+
+nav a{
+color:#bde7ff;
+text-decoration:none;
+font-weight:bold;
+margin:0 15px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#4db8ff;
+}
+
+/* Secciones */
+
+section{
+min-height:100vh;
+padding:80px 8%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.capsula{
+width:100%;
+max-width:1200px;
+padding:35px;
+border-radius:25px;
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.1);
+box-shadow:0 10px 35px rgba(0,0,0,.45);
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#4db8ff;
+text-shadow:0 0 25px #4db8ff;
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.2rem;
+max-width:900px;
+margin-inline:auto;
+}
+
+/* Grid */
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #4db8ff;
+box-shadow:0 0 25px rgba(77,184,255,.5);
+}
+
+h2{
+color:#4db8ff;
+margin-bottom:15px;
+font-size:2rem;
+}
+
+/* Tarjetas */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:25px;
+}
+
+.card{
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+border-left:5px solid #4db8ff;
+}
+
+
+
+.dragones{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.dragon{
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+text-align:center;
+transition:.3s;
+text-decoration:none;
+color:white;
+font-weight:bold;
+font-size:1.1rem;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.dragon:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px rgba(77,184,255,.4);
+border-color:#4db8ff;
+color:#4db8ff;
+}
+
+footer{
+padding:60px 20px;
+text-align:center;
+background:rgba(0,0,0,.4);
+margin-top:50px;
+}
+
+footer h2{
+color:#4db8ff;
+margin-bottom:15px;
+}
+
+footer p{
+max-width:700px;
+margin:0 auto 30px auto;
+line-height:1.8;
+color:#dfefff;
+}
+
+.boton{
+display:inline-block;
+margin-top:20px;
+padding:15px 35px;
+border-radius:15px;
+background:linear-gradient(135deg,#4db8ff,#2196f3);
+color:white;
+font-weight:bold;
+text-decoration:none;
+box-shadow:0 0 20px rgba(77,184,255,.5);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="decor1"></div>
+<div class="decor2"></div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#historia">Historia</a>
+<a href="#clases">Clases</a>
+<a href="#curiosidades">Curiosidades</a>
+<a href="#libro">Libro vs Película</a>
+</nav>
+
+<section id="inicio">
+<div class="capsula hero">
+
+<h1>Cómo Entrenar a Tu Dragón</h1>
+
+<p>
+Una de las franquicias animadas más exitosas de DreamWorks.
+La historia sigue a Hipo, un joven vikingo que desafía siglos
+de tradición al hacerse amigo de un temido Furia Nocturna llamado Chimuelo.
+</p>
+
+</div>
+</section>
+
+<section id="historia">
+
+<div class="capsula">
+
+<h2>Historia Principal</h2>
+
+<div class="grid">
+
+<div>
+
+<p>
+La historia se desarrolla en la isla de Berk, un lugar donde los vikingos han
+vivido durante generaciones en constante conflicto con los dragones. Los ataques
+de estas criaturas son frecuentes y han convertido la caza de dragones en una
+tradición fundamental para la supervivencia del pueblo.
+</p>
+
+<br>
+
+<p>
+Hipo Horrendo Abadejo III, hijo del jefe Estoico el Vasto, es muy diferente al
+resto de los jóvenes vikingos. No posee la fuerza física ni la agresividad que
+se espera de un guerrero, pero compensa esas carencias con inteligencia,
+curiosidad e ingenio.
+</p>
+
+<br>
+
+<p>
+Durante uno de los ataques de dragones a Berk, Hipo utiliza una máquina creada
+por él mismo para derribar a una criatura legendaria: un Furia Nocturna. Sin
+embargo, cuando encuentra al dragón atrapado en el bosque, descubre que no es
+capaz de matarlo. En lugar de eso, decide liberarlo.
+</p>
+
+<br>
+
+<p>
+Con el paso de los días, Hipo comienza a visitar al dragón en secreto.
+Observando su comportamiento, aprende que los dragones no son los monstruos que
+los vikingos siempre han creído. Poco a poco nace una amistad única entre ambos.
+</p>
+
+</div>
+
+<div class="imgbox">
+<img src="chimuelo.webp" alt="Chimuelo">
+</div>
+
+</div>
+
+<br><br>
+
+<p>
+Hipo descubre que el Furia Nocturna ha perdido parte de su cola debido al
+accidente que provocó su caída. Para ayudarlo, diseña una prótesis que le
+permite volver a volar. Gracias a este invento, ambos comienzan a explorar los
+cielos juntos y fortalecen aún más su vínculo.
+</p>
+
+<br>
+
+<p>
+El joven decide llamar al dragón Chimuelo. Mientras aprende a controlar la
+prótesis durante los vuelos, también descubre numerosos secretos sobre las
+distintas especies de dragones. Estos conocimientos le permiten destacar en el
+entrenamiento vikingo sin necesidad de recurrir a la violencia.
+</p>
+
+<br>
+
+<p>
+Mientras Hipo gana popularidad entre sus compañeros, Astrid empieza a sospechar
+de sus extraños comportamientos. Finalmente descubre la existencia de Chimuelo y
+es testigo de que los dragones pueden ser amistosos y leales.
+</p>
+
+<br>
+
+<p>
+Durante una expedición, Hipo, Astrid y Chimuelo descubren la verdadera razón por
+la que los dragones atacan Berk: una gigantesca criatura conocida como la
+Muerte Roja obliga a los demás dragones a llevarle comida para sobrevivir.
+</p>
+
+<br>
+
+<p>
+Cuando Hipo intenta explicar la verdad a los habitantes de Berk, nadie le cree.
+Esto provoca un enfrentamiento con su padre y la captura de Chimuelo por parte
+de los vikingos.
+</p>
+
+<br>
+
+<p>
+Finalmente, Hipo reúne a sus amigos y monta una misión de rescate utilizando
+dragones. La batalla culmina con un enfrentamiento épico contra la Muerte Roja,
+donde humanos y dragones luchan juntos por primera vez.
+</p>
+
+<br>
+
+<p>
+Aunque Hipo pierde una pierna durante la batalla, logra sobrevivir gracias a
+Chimuelo. La victoria demuestra que la convivencia entre humanos y dragones es
+posible, poniendo fin a siglos de guerra y dando inicio a una nueva era para
+Berk.
+</p>
+
+</div>
+
+</section>
+<div class="imgbox">
+<img src="chimuelo.webp">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="clases">
+
+<div class="capsula">
+
+<h2>Clases de Dragones</h2>
+
+<div class="dragones">
+
+<a href="clase fogonero.html" class="dragon">
+    Fogonero
+</a>
+
+<a href="clase piedra.html" class="dragon">
+    Piedra
+</a>
+
+<a href="clase espanto.html" class="dragon">
+    Espanto
+</a>
+
+<a href="clase rastreadora.html" class="dragon">
+    Rastreadora
+</a>
+
+<a href="clase afilada.html" class="dragon">
+    Afilada
+</a>
+
+<a href="clase marejada.html" class="dragon">
+    Marejada
+</a>
+
+<a href="clase misterio.html" class="dragon">
+    Misterio
+</a>
+
+<a href="clase embestida.html" class="dragon">
+    Embestida
+</a>
+
+<a href="clase desconocida.html" class="dragon">
+    Desconocida
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="curiosidades">
+
+<div class="capsula">
+
+<h2>Datos Curiosos</h2>
+
+<div class="cards">
+
+<div class="card">
+DreamWorks ocultó la silueta de un Furia Nocturna detrás de su logo al inicio de la película.
+</div>
+
+<div class="card">
+La adaptación cinematográfica cambia gran parte de la historia del libro original.
+</div>
+
+<div class="card">
+La banda sonora de John Powell es considerada una de las mejores del cine animado.
+</div>
+
+<div class="card">
+La relación entre Hipo y Chimuelo se inspiró parcialmente en la conexión entre un jinete y su caballo.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="libro">
+
+<div class="capsula">
+
+<h2>Diferencias con el Libro</h2>
+
+<div class="cards">
+
+<div class="card">
+En los libros Chimuelo es mucho más pequeño.
+</div>
+
+<div class="card">
+Astrid no existe en la obra original.
+</div>
+
+<div class="card">
+Los dragones tienen una personalidad muy diferente.
+</div>
+
+<div class="card">
+La historia y los conflictos principales fueron modificados para la película.
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>El Legado de Berk</h2>
+
+<p>
+Una historia sobre amistad, confianza y la capacidad de cambiar el mundo
+al desafiar las tradiciones.
+</p>
+
+<a href="Como Entrenar A Tu Dragón.html" class="boton-inicio">
+    INICIO
+</a>
+
+</footer>
+
+</body>
+</html>

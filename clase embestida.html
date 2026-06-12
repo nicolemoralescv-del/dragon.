@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clase Embestida Premium</title>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+background:linear-gradient(135deg,#050b1f,#0c1d45,#08112b);
+color:#eef8ff;
+overflow-x:hidden;
+}
+
+/* Decoración */
+
+.decor1,.decor2{
+position:fixed;
+width:320px;
+height:320px;
+border-radius:50%;
+background:radial-gradient(circle,#4db8ff33,transparent 70%);
+pointer-events:none;
+animation:float 8s ease-in-out infinite;
+z-index:-1;
+}
+
+.decor1{
+top:-120px;
+left:-120px;
+}
+
+.decor2{
+bottom:-120px;
+right:-120px;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+
+/* Navegación */
+
+nav{
+position:sticky;
+top:0;
+background:rgba(0,0,0,.7);
+backdrop-filter:blur(12px);
+padding:15px;
+text-align:center;
+z-index:999;
+}
+
+nav a{
+color:#bde7ff;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#4db8ff;
+}
+
+/* Secciones */
+
+section{
+min-height:100vh;
+padding:70px 8%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.hero{
+text-align:center;
+}
+
+.hero h1{
+font-size:5rem;
+color:#4db8ff;
+text-shadow:0 0 25px #4db8ff;
+}
+
+/* Contenedores */
+
+.capsula{
+background:rgba(255,255,255,.06);
+padding:30px;
+border-radius:25px;
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,.08);
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+align-items:center;
+}
+
+.imgbox img{
+width:100%;
+border-radius:20px;
+border:2px solid #4db8ff;
+box-shadow:0 0 25px rgba(77,184,255,.45);
+}
+
+h2{
+color:#4db8ff;
+margin-bottom:15px;
+}
+
+/* Tarjetas */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+padding:20px;
+border-left:4px solid #4db8ff;
+border-radius:15px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px rgba(77,184,255,.25);
+}
+
+/* Estadísticas */
+
+.stats{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+.stats th,
+.stats td{
+border:1px solid rgba(255,255,255,.08);
+padding:12px;
+}
+
+.stats th{
+background:#4db8ff;
+color:#001a2d;
+}
+
+.bar{
+height:18px;
+border-radius:20px;
+background:linear-gradient(
+90deg,
+#4db8ff,
+#80d4ff,
+#cceeff
+);
+}
+
+/* Botón */
+
+.boton{
+display:inline-block;
+padding:15px 35px;
+border-radius:15px;
+background:linear-gradient(
+135deg,
+#4db8ff,
+#2196f3
+);
+color:white;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 20px rgba(77,184,255,.5);
+transition:.3s;
+}
+
+.boton:hover{
+transform:translateY(-3px);
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#chimuelo">Furia Nocturna</a>
+<a href="#apariencia">Apariencia</a>
+<a href="#habilidades">Habilidades</a>
+</nav>
+
+<section id="inicio" class="hero">
+<div class="capsula">
+<h1>CLASE EMBESTIDA</h1>
+<p>Los dragones de la Clase Embestida destacan por su enorme velocidad, inteligencia y poder destructivo. Son difíciles de entrenar, pero una vez crean un vínculo con su jinete se convierten en los compañeros más leales.</p>
+</div>
+</section>
+
+<section id="chimuelo">
+<div class="grid">
+<div class="capsula">
+<h2>Furia Nocturna - Chimuelo</h2>
+<p>La Furia Nocturna es considerada una de las especies más raras y poderosas. Chimuelo es el último ejemplar conocido y el dragón más famoso de toda la franquicia.</p>
+</div>
+<div class="imgbox">
+<img src="Chimuelo.webp" alt="Chimuelo">
+</div>
+</div>
+</section>
+
+<section id="apariencia">
+<div class="grid">
+<div class="imgbox">
+<img src="Chimuelo.webp" alt="Chimuelo">
+</div>
+<div class="capsula">
+<h2>Apariencia</h2>
+<p>Posee escamas negras, grandes ojos verde amarillentos, alas aerodinámicas y una cola diseñada para maniobras de alta velocidad. Su cuerpo elegante le permite superar la barrera del sonido y camuflarse perfectamente en el cielo nocturno.</p>
+</div>
+</div>
+</section>
+
+<section id="habilidades">
+<div class="capsula">
+<h2>Habilidades y Debilidades</h2>
+<div class="cards">
+<div class="card"><b>Velocidad</b><br>Uno de los dragones más rápidos conocidos.</div>
+<div class="card"><b>Plasma</b><br>Dispara explosiones de plasma de enorme poder.</div>
+<div class="card"><b>Sigilo</b><br>Camuflaje casi perfecto durante la noche.</div>
+<div class="card"><b>Inteligencia</b><br>Capacidad de aprendizaje excepcional.</div>
+</div>
+<table class="stats">
+<tr><th>Atributo</th><th>Nivel</th></tr>
+<tr><td>Velocidad</td><td><div class="bar" style="width:100%"></div></td></tr>
+<tr><td>Ataque</td><td><div class="bar" style="width:98%"></div></td></tr>
+<tr><td>Agilidad</td><td><div class="bar" style="width:99%"></div></td></tr>
+<tr><td>Inteligencia</td><td><div class="bar" style="width:97%"></div></td></tr>
+<tr><td>Sigilo</td><td><div class="bar" style="width:100%"></div></td></tr>
+</table>
+<br>
+<div class="card"><b>Resumen:</b> La Furia Nocturna combina velocidad supersónica, camuflaje, plasma devastador y gran inteligencia, siendo uno de los dragones más completos y peligrosos.</div>
+</div>
+</section>
+
+<section style="min-height:auto;padding:50px 8%;">
+<div class="capsula" style="text-align:center;">
+<h2>Navegación</h2>
+<a href="Como Entrenar A Tu Dragón.html" style="display:inline-block;padding:15px 35px;border-radius:15px;background:#69d36f;color:#08110a;text-decoration:none;font-weight:bold;">⬅ Volver</a>
+</div>
+</section>
+</body></html>
